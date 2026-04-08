@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elemento Form</title>
+</head>
+
+<body>
+
+    <h2>Cadastro Alunos</h2>
+    <form action="#">
+        <label for="usuário">Nome:</label>
+        <input type="text" name="nome" id="nome_usuário">
+        <br><br>
+        <label for="contato_usuário">Telefone:</label>
+        <input type="number" name="tel" id="contato_usuário">
+        <br><br>
+        <label for="email_usuário">E-mail:</label>
+        <input type="email" name="email" id="email_usuário">
+        <br><br>
+        <p>Localidade:</p>
+
+        <input type="radio" name="localidade" id="cidade_usuario_1">
+        <label for="cidade-usuario_1">Viamão</label>
+        <br>
+        <input type="radio" name="localidade" id="cidade_usuario_2">
+        <label for="cidade_usuario_2">Canoas</label>
+        <br>
+        <input type="radio" name="localidade" id="cidade_usuario_3">
+        <label for="cidade_usuario_3">Alvorada</label>
+        <br>
+        <input type="radio" name="localidade" id="cidade_usuario_4">
+        <label for="cidade_usuario_4">Gravataí</label>
+
+        <p>Unidades do IOS:</p>
+
+        <input type="checkbox" name="centro" id="centro">
+        <label for="centro">Centro</label>
+        <br>
+        <input type="checkbox" name="p_areia" id="p_areia">
+        <label for="p_areia">Passo da Areia</label>
+        <br>
+        <input type="checkbox" name="a_Brasil" id="a_Brasil">
+        <label for="a_Brasil">Assis Brasil</label>
+
+        <p>Curso:</p>
+
+        <select name="lista_cursos" id="curso">
+            <option value="#" hidden selected>Selecione o Curso</option>
+            <option value="dev_web">Dev.Web</option>
+            <option value="suporte">Suporte</option>
+            <option value="erp">Adm. ERP</option>
+            <option value="pbi">Power B.I</option>
+        </select>
+        <br><br>
+        <!-- <input type="date" name="" id="">
+        <br>
+        <input type="color" name="" id="">
+        <br>
+        <br>
+        <input type="reset" value="Helena" id=""> -->
+        <br><br>
+        <label for="feedback" id="">Sugestões,elogios e críticas</label>
+<br>
+    <textarea 
+    name="feedback" 
+    id="feedback" 
+    placeholder="Deixe seu feedback" 
+    cols="25" rows="15 " 
+    required minlength="250"
+    maxlength="300"
+    >
+</textarea><br>
+<br><br><input type="submit" value="Salvar">
+    </form>
+
+</body>
+
+</html>
